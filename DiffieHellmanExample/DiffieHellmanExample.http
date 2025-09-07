@@ -1,0 +1,6 @@
+@DiffieHellmanExample_HostAddress = http://localhost:5137
+
+GET {{DiffieHellmanExample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
